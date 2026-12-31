@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+tmp_teacher_obj_info*.json
+logs*/
+output_test_result.npy
+.DS_Store
